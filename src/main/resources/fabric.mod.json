@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "buclient",
+  "version": "1.0.0",
+  "name": "BuClient",
+  "environment": "client",
+  "entrypoints": { "client": ["buclient.BuClient"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "26.3", "fabric-api": "*", "java": ">=25" }
+}
